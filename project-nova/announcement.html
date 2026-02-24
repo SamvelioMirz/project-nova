@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@100..900&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:wght@800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/announcement.css">
+    <title>Announcement</title>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h2 class="header-h2">NOVO SELLER</h2>
+            <select id="language" name="Язык" class="language">
+                <option value="moscow" class="language-txt">Язык</option>
+                <option value="russian">Русский</option>
+                <option value="english">English</option>
+                <option value="ukranian">Український</option>
+            </select>
+            <select id="language" name="Язык" class="language">
+                <option value="moscow" class="language-txt">Валюта</option>
+                <option value="russian">RUB ₽</option>-
+                <option value="english">GBP £</option>
+                <option value="ukranian">ISO ₴</option>
+            </select>
+            <button class="header-btn">
+                <span class="header-btn-txt">Перейти на NOVO</span>
+            </button>
+        </header>
+        <h2 class="ah-h2">Создание объявления</h2>
+        <nav class="nav">
+            <div class="nav-block"><a href="/ad.html" class="nav-txt">Мои объявления</a></div>
+            <div class="nav-block"><a href="#" class="nav-txt">Сообщения</a><span class="nav-txt-2">(4 новых)</span></div>
+            <div class="nav-block"><a href="/subscription.html" class="nav-txt">Управление подпиской</a></div>
+            <div class="nav-block"><img src="/img/settings-1.svg" class="settings-1" alt="settings-1"><a href="/settings.html" class="nav-txt"></a>Настройки профиля</a></div>
+        </nav>
+    </div>
+    <section class="main">
+        <div class="container">
+            <div class="used-ad-txts">
+                <h2 class="used-ad-h2">Использовано объявлений:</h2><span class="used-ad-p"> 4/10</span>
+            </div>
+            <div class="back-section">
+                <h2 class="back-section-h2">< Назад</h2>
+                <h2 class="back-section-h2-2">Создание нового объявления</h2>
+            </div>
+        <div class="content-all">
+            <div class="content-section">
+                <h2 class="content-section-h2">Обзор транспортного средства</h2>
+                <div class="content-section-input-class-all">
+                    <div class="content-section-input-class">
+                        <h2 class="content-section-input-h2">Категория</h2>
+                        <input class="content-section-input">
+                    </div>
+                    <div class="content-section-input-class">
+                        <h2 class="content-section-input-h2">Год начиная с</h2>
+                        <input class="content-section-input">
+                    </div>
+                </div>
+                <div class="content-section-input-class-all">
+                    <div class="content-section-input-class">
+                        <h2 class="content-section-input-h2">Марка</h2>
+                        <input class="content-section-input">
+                    </div>
+                    <div class="content-section-input-class">
+                        <h2 class="content-section-input-h2">Пробег</h2>
+                        <input class="content-section-input">
+                    </div>
+                </div>
+                <div class="content-section-input-class-all">
+                    <div class="content-section-input-class">
+                        <h2 class="content-section-input-h2">Модель</h2>
+                        <input class="content-section-input">
+                    </div>
+                    <div class="content-section-input-class">
+                        <h2 class="content-section-input-h2">Страна</h2>
+                        <input class="content-section-input">
+                    </div>
+                </div>
+                <div class="content-section-input-class-all">
+                    <div class="content-section-input-class">
+                        <h2 class="content-section-input-h2">Цена</h2>
+                        <input class="content-section-input">
+                    </div>
+                    <div class="content-section-input-class">
+                        <h2 class="content-section-input-h2">Вес</h2>
+                        <input class="content-section-input">
+                    </div>
+                </div>
+            </div>
+            <div class="media-files">
+                <h2 class="media-files-h2">Медиа файлы</h2>
+                <div class="image-inputs">
+                    <label for="file-input" class="uploud-label">
+                        <span class="file-input-txt">Нажмите, чтобы добавить главное фото</span>
+                        <input id="file-input" type="file" accept="image/*" />
+                    </label>
+                    <label for="file-input" class="uploud-label-2">
+                        <span class="file-input-txt-2">+</span>
+                        <input id="file-input" type="file" accept="image/*" />
+                    </label>
+                    <label for="file-input" class="uploud-label-2">
+                        <span class="file-input-txt-2">+</span>
+                        <input id="file-input" type="file" accept="image/*" />
+                    </label>
+                </div>
+                <div class="image-inputs">
+                    <label for="file-input" class="uploud-label-2">
+                        <span class="file-input-txt-2">+</span>
+                        <input id="file-input" type="file" accept="image/*" />
+                    </label>
+                    <label for="file-input" class="uploud-label-2">
+                        <span class="file-input-txt-2">+</span>
+                        <input id="file-input" type="file" accept="image/*" />
+                    </label>
+                    <label for="file-input" class="uploud-label-2">
+                        <span class="file-input-txt-2">+</span>
+                        <input id="file-input" type="file" accept="image/*" />
+                    </label>
+                </div>
+            </div>
+            <div class="media-files-2">
+            <label for="file-input" class="uploud-label-3">
+                <span class="file-input-txt-3">+ Добавить еще фото</span>
+                <input id="file-input" type="file" accept="image/*" />
+            </label>
+            </div>
+            <h2 class="editor-wrapper-h2">Описание</h2>
+            <div class="editor-wrapper">
+                <div class="toolbar">
+                    <button class="btn-bold" onmousedown="event.preventDefault()" onclick="execAction('bold')">B</button>
+                    <button class="btn-italic" onmousedown="event.preventDefault()" onclick="execAction('italic')">I</button>
+                    <button class="btn-underline" onmousedown="event.preventDefault()" onclick="execAction('underline')">U</button>
+                    <button class="btn-color" onmousedown="event.preventDefault()" onclick="execAction('foreColor', '#007bff')">A</button>
+                    <button class="btn-h1" onmousedown="event.preventDefault()" onclick="execAction('formatBlock', 'H1')">H1</button>
+                    <button onmousedown="event.preventDefault()" onclick="execAction('insertUnorderedList')">≡</button>
+                </div>
+                <div id="editor" class="editor-field" contenteditable="true"></div>
+                </div>
+            </div>
+            <div class="save-btns">
+                <button class="save-btn-2"><span class="save-btn-2-txt">Предпросмотр</span></button>
+                <button class="save-btn" onclick="saveData()">Сохранить изменения</button>
+            </div>
+        </div>
+    </section>
+    <section class="footer">
+        <div class="footer-line"></div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-content-txt">
+                    <h2 class="footer-content-h2">NOVO</h2>
+                    <p class="footer-content-p">Маркетплейс коммерчиского транспорта<br> и тяжелой техники</p>
+                </div>
+                <div class="footer-content-txt">
+                    <h2 class="footer-content-h2-2">Покупателю</h2>
+                    <p class="footer-content-p-2">Служба поддержки</p>
+                </div>
+                <div class="footer-content-txt">
+                    <h2 class="footer-content-h2-3">dasdsadasd</h2>
+                    <p class="footer-content-p-2">Служба поддержки</p>
+                </div>
+                <div class="footer-content-txt">
+                    <h2 class="footer-content-h2-2">Следите за нами</h2>
+                    <img src="/img/facebook-logo-button.svg" class="facebook-logo-button" alt="facebook-logo-button">
+                    <img src="/img/instagram 1.svg" class="instagram 1" alt="instagram 1">
+                    <img src="/img/youtube.svg" class="youtube" alt="youtube">
+                </div>
+            </div>
+            <div class="footer-mini">
+                <h2 class="footer-mini-h2">© 2019–2020 Группа компаний «NOVO»</h2>
+            </div>
+        </div>
+    </section>
+    <script src="/js/announcement.js"></script>
+</body>
+</html>
